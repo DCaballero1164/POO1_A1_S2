@@ -24,7 +24,7 @@ Está diseñado como ejercicio práctico para reforzar el uso de clases, paquete
 1. Abrir el proyecto en IntelliJ IDEA.
 2. Asegurarse de que el SDK y JDK 17 esté configurado en File > Project Structure > Project SDK.
 3. Marcar la carpeta src como Sources Root si no lo está.
-4. Ejecutar la clase Main.java desde el paquete app usando el botón Run o clic derecho → Run 'Main.main()'.
+4. Ejecutar la clase Main.java desde el paquete app usando el botón Run o clic derecho > Run 'Main.main()'.
 
 ## Notas adicionales
 
