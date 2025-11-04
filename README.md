@@ -7,9 +7,9 @@ Está diseñado como ejercicio práctico para reforzar el uso de clases, paquete
 
 ## Estructura de paquetes y clases
 
-- src.app.Main: Clase principal que instancia objetos y ejecuta el programa.
-- src.model.Cliente: Representa un cliente con atributos como nombre, correo, teléfono y dirección.
-- src.model.Direccion: Representa una dirección con atributos como calle, número, ciudad y región.
+- app.Main: Clase principal que instancia objetos y ejecuta el programa.
+- model.Cliente: Representa un cliente con atributos como nombre, correo, teléfono y dirección.
+- model.Direccion: Representa una dirección con atributos como calle, número, ciudad y región.
 
 ## Instrucciones para compilar y ejecutar
 
