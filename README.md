@@ -31,5 +31,5 @@ Está diseñado como ejercicio práctico para reforzar el uso de clases, paquete
 - El proyecto incluye documentación Javadoc en cada clase y método relevante.
 - Se recomienda generar el Javadoc con codificación UTF-8 para evitar errores en los caracteres con acentuación:
 
-En caso de tener errore de acentuacion, entrar en la pestaña Tools > Generate javadoc... y agregar la siguiente informacion en Command line arguments: 
+En caso de tener errores de acentuacion, entrar en la pestaña Tools > Generate javadoc... y agregar la siguiente informacion en Command line arguments: 
 -encoding UTF-8 -docencoding UTF-8 -charset UTF-8
